@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <h1>StudyHub</h1>
+            </div>
+            <div class="header-right">
+                <span class="greeting" id="greeting"></span>
+                <div class="user-avatar">JD</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <h2>Welcome back!</h2>
+            <p>Keep pushing your limits. You're making great progress! 🚀</p>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="stat-card">
+                <div class="stat-icon">📊</div>
+                <div class="stat-info">
+                    <h3>Study Hours</h3>
+                    <p class="stat-value" id="studyHours">0</p>
+                    <span class="stat-label">This Week</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <div class="stat-info">
+                    <h3>Completed Tasks</h3>
+                    <p class="stat-value" id="completedTasks">0</p>
+                    <span class="stat-label">Total</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🎯</div>
+                <div class="stat-info">
+                    <h3>Overall Progress</h3>
+                    <p class="stat-value" id="overallProgress">0%</p>
+                    <span class="stat-label">Achievement</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🔥</div>
+                <div class="stat-info">
+                    <h3>Current Streak</h3>
+                    <p class="stat-value" id="streak">0</p>
+                    <span class="stat-label">Days</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subjects Section -->
+        <section class="subjects-section">
+            <h2>Your Subjects</h2>
+            <div class="subjects-grid" id="subjectsGrid">
+                <!-- Subjects will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Study Progress Section -->
+        <section class="progress-section">
+            <h2>Weekly Progress</h2>
+            <div class="progress-container">
+                <div class="progress-chart">
+                    <div class="day-chart">
+                        <div class="day-bar" style="height: 40%;" title="2 hours"></div>
+                        <p>Mon</p>
+                    </div>
+                    <div class="day-chart">
+                        <div class="day-bar" style="height: 60%;" title="3 hours"></div>
+                        <p>Tue</p>
+                    </div>
+                    <div class="day-chart">
+                        <div class="day-bar" style="height: 50%;" title="2.5 hours"></div>
+                        <p>Wed</p>
+                    </div>
+                    <div class="day-chart">
+                        <div class="day-bar" style="height: 75%;" title="4 hours"></div>
+                        <p>Thu</p>
+                    </div>
+                    <div class="day-chart">
+                        <div class="day-bar" style="height: 85%;" title="4.5 hours"></div>
+                        <p>Fri</p>
+                    </div>
+                    <div class="day-chart">
+                        <div class="day-bar" style="height: 30%;" title="1.5 hours"></div>
+                        <p>Sat</p>
+                    </div>
+                    <div class="day-chart">
+                        <div class="day-bar" style="height: 20%;" title="1 hour"></div>
+                        <p>Sun</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tasks Section -->
+        <section class="tasks-section">
+            <div class="tasks-header">
+                <h2>Tasks & To-Do</h2>
+                <button class="btn-add-task" id="addTaskBtn">+ Add Task</button>
+            </div>
+            <div class="tasks-input-container" id="taskInputContainer" style="display: none;">
+                <input type="text" id="taskInput" placeholder="Enter a new task...">
+                <button id="submitTaskBtn" class="btn-submit">Add</button>
+                <button id="cancelTaskBtn" class="btn-cancel">Cancel</button>
+            </div>
+            <div class="tasks-list" id="tasksList">
+                <!-- Tasks will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Quick Actions Section -->
+        <section class="quick-actions-section">
+            <h2>Quick Actions</h2>
+            <div class="actions-grid">
+                <button class="action-btn" id="startStudyBtn">
+                    <span class="action-icon">▶️</span>
+                    <span>Start Study</span>
+                </button>
+                <button class="action-btn" id="breakBtn">
+                    <span class="action-icon">☕</span>
+                    <span>Take a Break</span>
+                </button>
+                <button class="action-btn" id="resourcesBtn">
+                    <span class="action-icon">📖</span>
+                    <span>Resources</span>
+                </button>
+                <button class="action-btn" id="settingsBtn">
+                    <span class="action-icon">⚙️</span>
+                    <span>Settings</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Notification -->
+        <div class="notification" id="notification"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
